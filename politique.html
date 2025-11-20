@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Politique de Confidentialité – MyAfya</title>
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+  <!-- Bootstrap Icons -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    rel="stylesheet"
+  >
+
+  <style>
+    :root {
+      --myafya-primary: #0096c7;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, sans-serif;
+      background-color: #f5f7fb;
+      color: #1f2933;
+    }
+
+    .navbar {
+      background: #ffffff;
+      box-shadow: 0 1px 8px rgba(15, 23, 42, 0.06);
+    }
+
+    .navbar-brand {
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      color: var(--myafya-primary) !important;
+    }
+
+    .page-header {
+      padding-top: 5rem;
+      padding-bottom: 1.5rem;
+    }
+
+    .page-title {
+      font-size: 1.9rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    .page-subtitle {
+      color: #6b7280;
+      font-size: 0.95rem;
+    }
+
+    .policy-layout {
+      padding-bottom: 3rem;
+    }
+
+    .policy-sidebar {
+      position: sticky;
+      top: 5.5rem; /* sous la navbar */
+    }
+
+    .nav-section-title {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #9ca3af;
+      margin-bottom: 0.5rem;
+    }
+
+    .nav-pills .nav-link {
+      border-radius: 999px;
+      color: #4b5563;
+      font-size: 0.9rem;
+      padding: 0.45rem 0.9rem;
+      margin-bottom: 0.25rem;
+      transition: background-color 0.15s ease, color 0.15s ease,
+        transform 0.15s ease;
+    }
+
+    .nav-pills .nav-link i {
+      font-size: 0.95rem;
+      margin-right: 0.35rem;
+    }
+
+    .nav-pills .nav-link:hover {
+      background-color: rgba(0, 150, 199, 0.08);
+      color: var(--myafya-primary);
+      transform: translateX(2px);
+    }
+
+    .nav-pills .nav-link.active {
+      background-color: var(--myafya-primary);
+      color: #ffffff;
+    }
+
+    .policy-card {
+      background: #ffffff;
+      border-radius: 1rem;
+      padding: 1.75rem 1.5rem;
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+      margin-bottom: 1.5rem;
+    }
+
+    @media (min-width: 992px) {
+      .policy-card {
+        padding: 2.25rem 2rem;
+      }
+    }
+
+    .policy-card h2 {
+      font-size: 1.35rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.75rem;
+      transition: color 0.15s ease, transform 0.15s ease;
+    }
+
+    .policy-card h2 i {
+      font-size: 1.2rem;
+      color: var(--myafya-primary);
+    }
+
+    .policy-card:hover h2 {
+      color: var(--myafya-primary);
+      transform: translateY(-1px);
+    }
+
+    .policy-card p,
+    .policy-card ul {
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    .policy-card ul {
+      padding-left: 1.1rem;
+    }
+
+    .policy-card li + li {
+      margin-top: 0.2rem;
+    }
+
+    .keyword-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.1rem 0.5rem;
+      border-radius: 999px;
+      background: rgba(0, 150, 199, 0.08);
+      color: var(--myafya-primary);
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-left: 0.25rem;
+    }
+
+    a {
+      color: var(--myafya-primary);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    a:hover {
+      color: #00709a;
+      text-decoration: underline;
+    }
+
+    footer {
+      border-top: 1px solid #e5e7eb;
+      background: #ffffff;
+      padding: 1rem 0;
+      font-size: 0.85rem;
+      color: #6b7280;
+    }
+
+    .footer-logo {
+      font-weight: 700;
+      color: var(--myafya-primary);
+    }
+
+    @media (max-width: 991.98px) {
+      .policy-sidebar {
+        position: static;
+        margin-bottom: 1rem;
+      }
+      .navbar {
+        position: sticky;
+        top: 0;
+        z-index: 1020;
+      }
+    }
+  </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#policyNav" data-bs-offset="100" tabindex="0">
+
+  <!-- Navbar principale -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="#">MyAfya</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#mainNavbar" aria-controls="mainNavbar"
+              aria-expanded="false" aria-label="Afficher le menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <!-- Navigation des sections en priorité sur mobile -->
+        <div class="d-lg-none w-100 mb-2">
+          <div class="nav-section-title">Navigation</div>
+          <nav class="nav nav-pills flex-column">
+            <a class="nav-link" href="#intro">
+              <i class="bi bi-info-circle"></i> Introduction
+            </a>
+            <a class="nav-link" href="#data">
+              <i class="bi bi-folder2-open"></i> Données collectées
+            </a>
+            <a class="nav-link" href="#purposes">
+              <i class="bi bi-bullseye"></i> Finalités
+            </a>
+            <a class="nav-link" href="#security">
+              <i class="bi bi-shield-check"></i> Sécurité
+            </a>
+            <a class="nav-link" href="#rights">
+              <i class="bi bi-people"></i> Vos droits
+            </a>
+            <a class="nav-link" href="#contact">
+              <i class="bi bi-envelope"></i> Contact
+            </a>
+          </nav>
+          <hr class="text-muted">
+        </div>
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <span class="nav-link disabled">Politique de confidentialité</span>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- En-tête de page -->
+  <header class="page-header">
+    <div class="container">
+      <div class="row g-4 align-items-end">
+        <div class="col-lg-8">
+          <h1 class="page-title">Politique de Confidentialité</h1>
+          <p class="page-subtitle mb-1">
+            Plateforme de télémédecine MyAfya – protection de vos
+            <strong>données médicales</strong>
+            <span class="keyword-pill">sécurité</span>
+            <span class="keyword-pill">anonymat</span>
+          </p>
+            </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Layout principal -->
+  <main class="policy-layout">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Menu sticky -->
+        <aside class="col-lg-3 d-none d-lg-block">
+          <div class="policy-sidebar">
+            <div class="nav-section-title">Navigation</div>
+            <nav id="policyNav" class="nav nav-pills flex-column">
+              <a class="nav-link active" href="#intro">
+                <i class="bi bi-info-circle"></i> Introduction
+              </a>
+              <a class="nav-link" href="#data">
+                <i class="bi bi-folder2-open"></i> Données collectées
+              </a>
+              <a class="nav-link" href="#purposes">
+                <i class="bi bi-bullseye"></i> Finalités
+              </a>
+              <a class="nav-link" href="#security">
+                <i class="bi bi-shield-check"></i> Sécurité
+              </a>
+              <a class="nav-link" href="#rights">
+                <i class="bi bi-people"></i> Vos droits
+              </a>
+              <a class="nav-link" href="#contact">
+                <i class="bi bi-envelope"></i> Contact
+              </a>
+            </nav>
+          </div>
+        </aside>
+
+        <!-- Contenu -->
+        <section class="col-lg-9">
+          <!-- Introduction -->
+          <article id="intro" class="policy-card">
+            <h2>
+              <i class="bi bi-info-circle"></i>
+              Introduction
+            </h2>
+            <p>
+              La plateforme de télémédecine MyAfya a été conçue pour faciliter
+              la prise en charge médicale à distance, tout en garantissant la
+              <strong>confidentialité</strong> et la
+              <strong>sécurité</strong> de vos
+              <strong>données médicales</strong>.
+            </p>
+            <p>
+              Cette politique décrit la manière dont nous collectons, utilisons,
+              stockons et protégeons vos informations, ainsi que les droits dont
+              vous disposez. Notre objectif est de vous offrir un service
+              performant, dans le respect des exigences légales et des bonnes
+              pratiques en matière d’<strong>anonymat</strong> et de
+              <strong>protection des données</strong>.
+            </p>
+          </article>
+
+          <!-- Données collectées -->
+          <article id="data" class="policy-card">
+            <h2>
+              <i class="bi bi-folder2-open"></i>
+              Données collectées
+            </h2>
+            <p>
+              Dans le cadre de l’utilisation de MyAfya, nous pouvons être amenés
+              à traiter les catégories de données suivantes :
+            </p>
+            <ul>
+              <li>
+                <strong>Données d’identification</strong>
+                (nom, prénom, numéro de téléphone, adresse e‑mail, identifiant
+                de compte).
+              </li>
+              <li>
+                <strong>Données médicales</strong>
+                (symptômes, antécédents, diagnostics, prescriptions,
+                comptes‑rendus de téléconsultation).
+              </li>
+              <li>
+                <strong>Données techniques et d’usage</strong>
+                (appareil utilisé, adresse IP, logs de connexion, statistiques
+                d’utilisation).
+              </li>
+            </ul>
+            <p>
+              Lorsque cela est possible et compatible avec la finalité du
+              traitement, nous mettons en œuvre des mécanismes
+              d’<strong>anonymat</strong> ou de pseudonymisation afin de limiter
+              l’identification directe des patients.
+            </p>
+          </article>
+
+          <!-- Finalités -->
+          <article id="purposes" class="policy-card">
+            <h2>
+              <i class="bi bi-bullseye"></i>
+              Finalités du traitement
+            </h2>
+            <p>Vos données sont collectées et utilisées pour :</p>
+            <ul>
+              <li>
+                Permettre la fourniture des services de
+                <strong>télémédecine</strong> (prise de rendez‑vous,
+                téléconsultation, suivi).
+              </li>
+              <li>
+                Assurer la mise en relation entre patients et professionnels de
+                santé habilités.
+              </li>
+              <li>
+                Garantir la <strong>sécurité</strong> et le bon
+                fonctionnement de la plateforme (prévention des abus, journal
+                d’audit).
+              </li>
+              <li>
+                Répondre aux obligations légales et réglementaires applicables
+                au secteur de la santé.
+              </li>
+              <li>
+                Produire des statistiques et analyses dans un cadre
+                <strong>anonymisé</strong>, à des fins d’amélioration continue
+                de nos services.
+              </li>
+            </ul>
+          </article>
+
+          <!-- Sécurité -->
+          <article id="security" class="policy-card">
+            <h2>
+              <i class="bi bi-shield-check"></i>
+              Sécurité et confidentialité
+            </h2>
+            <p>
+              Nous accordons une importance primordiale à la
+              <strong>sécurité</strong> de vos
+              <strong>données médicales</strong>. Différentes mesures techniques
+              et organisationnelles sont mises en œuvre :
+            </p>
+            <ul>
+              <li>
+                Chiffrement des flux et des données sensibles lorsque cela est
+                approprié.
+              </li>
+              <li>
+                Contrôle strict des accès, journalisation des connexions et
+                authentification renforcée.
+              </li>
+              <li>
+                Hébergement sur des infrastructures sécurisées conformes aux
+                standards du secteur médical.
+              </li>
+              <li>
+                Procédures internes visant à limiter l’accès aux seules
+                personnes autorisées, dans le respect du secret médical.
+              </li>
+            </ul>
+            <p>
+              Nous travaillons en continu à l’amélioration de ces dispositifs
+              pour protéger au mieux votre vie privée et garantir un haut niveau
+              de <strong>sécurité</strong>.
+            </p>
+          </article>
+
+          <!-- Droits -->
+          <article id="rights" class="policy-card">
+            <h2>
+              <i class="bi bi-people"></i>
+              Vos droits
+            </h2>
+            <p>
+              Conformément à la réglementation applicable à la protection des
+              données, vous disposez notamment des droits suivants :
+            </p>
+            <ul>
+              <li>Accès à vos données personnelles.</li>
+              <li>Rectification de données inexactes ou incomplètes.</li>
+              <li>
+                Suppression de vos données, dans les limites permises par la loi
+                et les obligations de conservation.
+              </li>
+              <li>
+                Limitation ou opposition à certains traitements, lorsque cela
+                est applicable.
+              </li>
+              <li>
+                Portabilité de certaines données, sur demande expresse et dans
+                un format structuré.
+              </li>
+            </ul>
+            <p>
+              Vous pouvez exercer ces droits en nous contactant via les
+              coordonnées indiquées dans la section
+              <a href="#contact">Contact</a>.
+            </p>
+          </article>
+
+          <!-- Contact -->
+          <article id="contact" class="policy-card">
+            <h2>
+              <i class="bi bi-envelope"></i>
+              Contact
+            </h2>
+            <p>
+              Pour toute question relative à cette politique de confidentialité,
+              à vos <strong>données médicales</strong> ou à l’exercice de vos
+              droits, vous pouvez nous contacter :
+            </p>
+            <ul class="list-unstyled">
+              <li>
+                <i class="bi bi-envelope me-2"></i>
+                E‑mail : <a href="mailto:support@myafya.com">support@myafya.com</a>
+              </li>
+              <li class="mt-1">
+                <i class="bi bi-globe me-2"></i>
+                Site : <a href="https://leokongo.com" target="_blank" rel="noopener">
+                  leokongo.com
+                </a>
+              </li>
+            </ul>
+          </article>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <div>
+        <span class="footer-logo">MyAfya</span> &copy; 2025 – Tous droits réservés
+      </div>
+      <div>
+        Besoin d’aide ? 
+        <a href="mailto:support@myafya.com">Contactez le support</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
